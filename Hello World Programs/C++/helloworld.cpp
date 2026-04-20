@@ -1,8 +1,7 @@
-#include <iostream>
-using namespace std;
+#include <stdio.h>
 
-int main() {
-  cout<<"Hello World!"<<endl;  
-
-	return 0;
+int main()
+{
+    printf("Hello World");
+    return 0;
 }

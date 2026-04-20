@@ -1,12 +1,25 @@
-msg = input()
-shift = int(input())
-def fn(msg,shift): 
-    ans = "" 
-    for i in range(len(msg)): 
-        char = msg[i] 
-        if (char.isupper()): 
-            ans += chr((ord(char) + shift-65) % 26 + 65)  
-        else: 
-            ans += chr((ord(char) + shift-97) % 26 + 97) 
-    return ans
-print ("After Encryption of the message with the given shift : " + fn(msg,shift))
+print("Welcome to Caesar Cipher in Python")
+print("Enter a string")
+
+string = input()
+
+print("Enter the number by which the alphabets are to be moved")
+
+num = int(input())
+
+op_string=''
+
+for s in string:
+    asc = ord(s)
+    if(asc>=48 and asc<=57):
+        mod = num%10
+        ch = chr(asc + mod)
+        op_string+=str(ch)
+    
+    elif (asc>=65 and asc<=90) or (asc>=97 and asc<=122):
+        mod = num%26
+        ch = chr(asc + mod)
+        op_string+=str(ch)
+
+print("The SHifted & Encoded string is:")
+print(op_string)
